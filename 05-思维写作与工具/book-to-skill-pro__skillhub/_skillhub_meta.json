@@ -1,0 +1,15 @@
+{
+  "slug": "book-to-skill-pro",
+  "name": "书匠——炼书成器",
+  "version": "1.0.0",
+  "installedAt": 1797307917912,
+  "source": "skillhub",
+  "namespace": "user_02d72e1b",
+  "canonicalName": "@user_02d72e1b/book-to-skill-pro",
+  "iconSource": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/34a07e4e-fec8-4ce0-aaf8-a83e46546c2d.png",
+  "labels": {
+    "requires_api_key": "false"
+  },
+  "iconLocalPath": "C:\\Users\\12700\\.workbuddy\\skills\\book-to-skill-pro__skillhub\\_icon.png",
+  "iconDownloadedFrom": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/34a07e4e-fec8-4ce0-aaf8-a83e46546c2d.png"
+}

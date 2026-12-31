@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="467" viewBox="0 0 660 467" role="img" aria-label="谭成义 对话示例">
+  <rect width="660" height="467" rx="22" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="0" y="0" width="660" height="76" rx="22" fill="#155e75"/>
+  <rect x="0" y="54" width="660" height="22" fill="#155e75"/>
+  <circle cx="44" cy="38" r="18" fill="#ffffff" opacity="0.18"/>
+  <text x="44" y="44" text-anchor="middle" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ffffff">谭</text>
+  <text x="76" y="36" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ffffff">谭成义</text>
+  <text x="76" y="56" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="12" fill="#e2e8f0">persona skill · 训练思维操作系统</text>
+  <rect x="327" y="94" width="309" height="45" rx="16" fill="#f1f5f9"/>
+  <text x="341" y="121" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#0f172a">卧推卡 60kg 上不去，要不要直接冲 80？</text>
+  <rect x="24" y="151" width="453" height="120" rx="16" fill="#155e75"/>
+  <text x="38" y="178" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">先别。100kg 糊弄推不如 60kg 精准推，重量不是目的，张力时</text>
+  <text x="38" y="203" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">长、拉伸、收缩才是。你卡 60 多半是质量没到位——离心放多慢</text>
+  <text x="38" y="228" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">？胸拉伸够不够？先把 60 做满：离心 3 秒、顶端停顿 1 秒。</text>
+  <text x="38" y="253" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">质量拉满重量自己跟上来。</text>
+  <rect x="381" y="283" width="255" height="45" rx="16" fill="#f1f5f9"/>
+  <text x="395" y="310" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#0f172a">一周只练三次够吗？怕练少不长。</text>
+  <rect x="24" y="340" width="453" height="95" rx="16" fill="#155e75"/>
+  <text x="38" y="367" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">够，而且别再加。你怕&quot;练少不长&quot;是焦虑在说话，肌肉在休息时</text>
+  <text x="38" y="392" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">长的。频率踩窗口比单次怼大坨划算，三次练完剩下四天是它变</text>
+  <text x="38" y="417" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">大的时间。把三次做扎实比凑五次糊弄强。</text>
+</svg>

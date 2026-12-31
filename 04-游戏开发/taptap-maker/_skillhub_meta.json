@@ -1,0 +1,14 @@
+{
+  "name": "TapTap制造",
+  "installedAt": 1798448443178,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2092869623737692160",
+  "pay_mode": 0,
+  "description_zh": "TapTap Maker WorkBuddy 插件为 WorkBuddy 提供完整的 TapTap Maker 游戏本地 AI 开发能力。\n插件内置 Maker MCP、CLI、开发 Skills、项目快捷命令、跨平台启动器和连接排障文档，",
+  "description_en": "The TapTap Maker WorkBuddy plugin provides WorkBuddy with a complete set of local AI development capabilities for TapTap Maker games.\nThe plugin includes Maker MCP, CLI, development Skills, project shortcut commands, cross-platform launcher, and connection troubleshooting documentation.",
+  "display_name_en": "TapTapMaker",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/operation-platform/skill-icons/skill_2092869623737692160/6d97e11454443f2c.jpg",
+  "iconLocalPath": "C:\\Users\\12700\\.workbuddy\\skills\\taptap-maker\\_icon.jpg",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/operation-platform/skill-icons/skill_2092869623737692160/6d97e11454443f2c.jpg"
+}
