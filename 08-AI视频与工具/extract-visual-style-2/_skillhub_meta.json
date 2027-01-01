@@ -1,0 +1,11 @@
+{
+  "name": "视觉风格提取2",
+  "installedAt": 1793531850911,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2116725321689395200",
+  "pay_mode": 0,
+  "description_zh": "从图像、动画、影视中提取可迁移的视觉风格系统，产出项目美术风格规范与视觉圣经。",
+  "description_en": "Extract transferable visual-style systems from images, animation and film into art-direction bibles.",
+  "iconSource": "letter:auto"
+}

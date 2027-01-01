@@ -1,0 +1,15 @@
+{
+  "slug": "hongshi-math2-physics-exam-practice",
+  "name": "红师军队文职数学2物理刷题",
+  "version": "1.0.0",
+  "installedAt": 1795332503334,
+  "source": "skillhub",
+  "namespace": "hongshi-education",
+  "canonicalName": "@hongshi-education/hongshi-math2-physics-exam-practice",
+  "iconSource": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/709517/dde9ce7625464ac5abfab60ef1761fc1.png",
+  "labels": {
+    "requires_api_key": "false"
+  },
+  "iconLocalPath": "C:\\Users\\18689\\.workbuddy\\skills\\hongshi-math2-physics-exam-practice__skillhub\\_icon.png",
+  "iconDownloadedFrom": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/709517/dde9ce7625464ac5abfab60ef1761fc1.png"
+}

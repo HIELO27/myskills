@@ -1,0 +1,15 @@
+{
+  "slug": "hongshi-military-civilian-exam-practice",
+  "name": "红师军队文职公共科目刷题",
+  "version": "1.0.4",
+  "installedAt": 1795332498835,
+  "source": "skillhub",
+  "namespace": "hongshi-education",
+  "canonicalName": "@hongshi-education/hongshi-military-civilian-exam-practice",
+  "iconSource": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/709517/c589aa5445964ea7ab353dcd4d63e459.png",
+  "labels": {
+    "requires_api_key": "false"
+  },
+  "iconLocalPath": "C:\\Users\\18689\\.workbuddy\\skills\\hongshi-military-civilian-exam-practice__skillhub\\_icon.png",
+  "iconDownloadedFrom": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/709517/c589aa5445964ea7ab353dcd4d63e459.png"
+}

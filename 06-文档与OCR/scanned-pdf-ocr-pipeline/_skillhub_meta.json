@@ -1,0 +1,12 @@
+{
+  "name": "扫描件 OCR 转文本",
+  "installedAt": 1796834566095,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2108009046331334656",
+  "pay_mode": 0,
+  "description_zh": "把无文字层的扫描版 PDF OCR 成可检索文本。与同类工具的四点差异：①先用 PyMuPDF 诊断确认真无文字层再决定是否 OCR，不浪费算力；②批量前预估总耗时（实测 1194 页约 100 分钟）让用户先知情；③OCR 后自动做质量自检（繁体占比、重复行占比、单字行占比），问题当场暴露而非留给下游；④断点续跑，中断不丢进度。附 RapidOCR 引擎选型对比与 dpi=120 实测甜点参数。",
+  "description_en": "OCR scanned PDFs into searchable text, with four differentiators over generic tools - diagnose before spending compute, estimate total runtime upfront, self-check output quality (traditional-Chinese ratio, duplicate-line ratio, single-char-line ratio) so problems surface immediately, and resume from where it stopped. Includes engine selection data and a measured dpi=120 sweet spot.",
+  "display_name_en": "Scanned PDF OCR Pipeline",
+  "iconSource": "letter:auto"
+}

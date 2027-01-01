@@ -1,0 +1,143 @@
+{
+  "wrongQuestions": [
+    {
+      "id": "wf-mother-20261201",
+      "setId": "set-wavelength-speed-20261201",
+      "setName": "由波函数读波长与波速",
+      "subject": "物理",
+      "chapter": "振动和波动",
+      "knowledgePoint": "机械波·由波函数 y=Acos(ωt−kx) 读取波长与波速",
+      "questionType": "单选题",
+      "question": "一平面简谐波的波函数为 y = 0.02 cos(4πt − 0.2πx)（SI单位），则其波长和波速分别为（　）。",
+      "options": {
+        "A": "10 m 和 20 m/s",
+        "B": "5 m 和 10 m/s",
+        "C": "10 m 和 10 m/s",
+        "D": "20 m 和 40 m/s"
+      },
+      "userAnswer": "D",
+      "correctAnswer": "A",
+      "isWrong": true,
+      "errorCount": 1,
+      "firstWrongAt": "2026-12-01T23:53:29+08:00",
+      "lastWrongAt": "2026-12-01T23:53:29+08:00",
+      "analysis": {
+        "考点": "由波函数标准式 y=Acos(ωt−kx) 读取 ω、k，进而求波长与波速",
+        "依据": "对照标准式读出 ω=4π、k=0.2π；波长 λ=2π/k=2π/0.2π=10 m；波速 u=ω/k=4π/0.2π=20 m/s（或 u=λ/T，T=2π/ω=0.5 s）",
+        "易错点": "把 ω/k=20 误当成波长代入，再把 λ/T 算成 40，得到 D。记住：t 前系数管周期，x 前系数管波长，两者相除才是波速。λ=2π/k，u=ω/k，别对调。"
+      }
+    },
+    {
+      "id": "wf-v1-20261201",
+      "setId": "set-wavelength-speed-20261201",
+      "setName": "由波函数读波长与波速",
+      "subject": "物理",
+      "chapter": "振动和波动",
+      "knowledgePoint": "机械波·由波函数读取波长与波速",
+      "questionType": "计算题",
+      "question": "y = 0.05 cos(2πt − 0.5πx)（SI），求波长 λ 和波速 u。",
+      "options": null,
+      "userAnswer": null,
+      "correctAnswer": "λ = 4 m，u = 4 m/s",
+      "isWrong": false,
+      "status": "套题配套练习·未作答",
+      "errorCount": 0,
+      "firstWrongAt": null,
+      "lastWrongAt": null,
+      "analysis": {
+        "考点": "同型换数——直接读 ω、k 套公式",
+        "依据": "ω=2π，k=0.5π；λ=2π/0.5π=4 m；T=2π/2π=1 s；u=ω/k=2π/0.5π=4 m/s",
+        "易错点": "0.5π 做分母时别漏 π，2π÷0.5π=4 不是 4π。"
+      }
+    },
+    {
+      "id": "wf-v2-20261201",
+      "setId": "set-wavelength-speed-20261201",
+      "setName": "由波函数读波长与波速",
+      "subject": "物理",
+      "chapter": "振动和波动",
+      "knowledgePoint": "机械波·系数不含 π 时的参数读取",
+      "questionType": "计算题",
+      "question": "y = 0.02 cos(10t − 2x)（SI），求波长 λ 和波速 u。",
+      "options": null,
+      "userAnswer": null,
+      "correctAnswer": "λ = π m，u = 5 m/s",
+      "isWrong": false,
+      "status": "套题配套练习·未作答",
+      "errorCount": 0,
+      "firstWrongAt": null,
+      "lastWrongAt": null,
+      "analysis": {
+        "考点": "系数不带 π 时仍套同一组公式",
+        "依据": "ω=10，k=2；λ=2π/k=2π/2=π m；u=ω/k=10/2=5 m/s",
+        "易错点": "λ=2π/k 里的 2π 是公式自带的，与系数是否含 π 无关；别把 λ 算成 2π/10 或 10/2。"
+      }
+    },
+    {
+      "id": "wf-v3-20261201",
+      "setId": "set-wavelength-speed-20261201",
+      "setName": "由波函数读波长与波速",
+      "subject": "物理",
+      "chapter": "振动和波动",
+      "knowledgePoint": "机械波·由波函数判断传播方向",
+      "questionType": "计算题",
+      "question": "y = 0.02 cos(4πt + 0.2πx)（SI），求 λ、u，并指出传播方向。",
+      "options": null,
+      "userAnswer": null,
+      "correctAnswer": "λ = 10 m，u = 20 m/s，沿 x 轴负方向传播",
+      "isWrong": false,
+      "status": "套题配套练习·未作答",
+      "errorCount": 0,
+      "firstWrongAt": null,
+      "lastWrongAt": null,
+      "analysis": {
+        "考点": "传播方向由 ωt 与 kx 中间的符号决定",
+        "依据": "ω=4π，k=0.2π；λ=2π/0.2π=10 m；u=4π/0.2π=20 m/s；括号中为 ωt+kx（加号）→ 沿 x 轴负方向传播",
+        "易错点": "波长波速取 k 的绝对值算，不受符号影响；方向只看符号：减号→+x，加号→−x。别因为 k 前是加号就把波长算成负的。"
+      }
+    },
+    {
+      "id": "wf-v4-20261201",
+      "setId": "set-wavelength-speed-20261201",
+      "setName": "由波函数读波长与波速",
+      "subject": "物理",
+      "chapter": "振动和波动",
+      "knowledgePoint": "机械波·由波函数求某点某时刻的位移",
+      "questionType": "计算题",
+      "question": "波函数 y = 0.02 cos(4πt − 0.2πx)（SI），求 x = 5 m 处质点在 t = 0.5 s 时的位移。",
+      "options": null,
+      "userAnswer": null,
+      "correctAnswer": "y = −0.02 m",
+      "isWrong": false,
+      "status": "套题配套练习·未作答",
+      "errorCount": 0,
+      "firstWrongAt": null,
+      "lastWrongAt": null,
+      "analysis": {
+        "考点": "求某点位移——直接把 x、t 代入波函数算 cos",
+        "依据": "相位 = 4π×0.5 − 0.2π×5 = 2π − π = π；y = 0.02 cos(π) = −0.02 m",
+        "易错点": "0.2π×5=π 不是 0.2π×5=π/5；cos π=−1，质点此刻在负端点，别写成 +0.02。"
+      }
+    }
+  ],
+  "sets": [
+    {
+      "setId": "set-wavelength-speed-20261201",
+      "setName": "由波函数读波长与波速（母题+4变式）",
+      "description": "围绕机械波波函数 y=Acos(ωt−kx) 的一套专项练习：母题为真题（做错1次），4道变式覆盖同型换数、系数不含π、传播方向判断、求某点位移。",
+      "subject": "物理",
+      "chapter": "振动和波动",
+      "knowledgePoint": "机械波·波函数参数读取",
+      "questionIds": [
+        "wf-mother-20261201",
+        "wf-v1-20261201",
+        "wf-v2-20261201",
+        "wf-v3-20261201",
+        "wf-v4-20261201"
+      ],
+      "totalQuestions": 5,
+      "wrongCount": 1,
+      "createdAt": "2026-12-01T23:53:29+08:00"
+    }
+  ]
+}
